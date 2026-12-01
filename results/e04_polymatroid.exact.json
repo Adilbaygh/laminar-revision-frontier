@@ -1,0 +1,9 @@
+{
+ "experiment": "e04_polymatroid",
+ "networks": 120,
+ "points": 360,
+ "prefix_rank_monotonicity_failures": 0,
+ "quick": false,
+ "submodularity_checks": 360,
+ "submodularity_failures": 0
+}

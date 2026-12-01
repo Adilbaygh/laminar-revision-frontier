@@ -1,0 +1,2641 @@
+{
+ "H12": {
+  "a_RHLR_no_info_free_revision": true,
+  "b_median_RHLR_minus_B2_le_0": true,
+  "c_oracle_floor_dominates": true
+ },
+ "budget_fraction_per_update": 0.1,
+ "experiment": "e07_rolling_shocks",
+ "paired_RHLR_minus_B2": {
+  "realized_floor": {
+   "count": 40,
+   "max": 7.566664977920468e-08,
+   "mean": -1.0608333762124333e-08,
+   "median": 0.0,
+   "min": -1.0000000011389787e-07
+  },
+  "total_revision_rel": {
+   "count": 40,
+   "max": -1.557414337230107e-07,
+   "mean": -0.169274643324239,
+   "median": -0.18187944926741917,
+   "min": -0.351137461521635
+  }
+ },
+ "per_season": [
+  {
+   "B0": {
+    "S": 0.4309380717148361,
+    "fallbacks": 0,
+    "floor": 0.35714276785714283,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 257.03353000000004
+   },
+   "B1": {
+    "S": 0.4309380717148359,
+    "fallbacks": 0,
+    "floor": 0.3614332210195789,
+    "info_free_revision_rel": 1.3187010225121818e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.028049641226378035,
+    "total_revision_rel": 0.02804965441338826,
+    "volume": 257.0335299999999
+   },
+   "B1-MM": {
+    "S": 0.430938071714836,
+    "fallbacks": 0,
+    "floor": 0.36143322101957887,
+    "info_free_revision_rel": 0.065725855583835,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.012075309543356595,
+    "total_revision_rel": 0.07780116512719158,
+    "volume": 257.03353
+   },
+   "B2": {
+    "S": 0.430938071714836,
+    "fallbacks": 0,
+    "floor": 0.36143322101957887,
+    "info_free_revision_rel": 0.06572585558383508,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.012075309543356765,
+    "total_revision_rel": 0.07780116512719185,
+    "volume": 257.03353
+   },
+   "Oracle": {
+    "floor": 0.3614332210195789,
+    "volume": 257.03353
+   },
+   "RH-LR": {
+    "S": 0.4309380716485603,
+    "fallbacks": 0,
+    "floor": 0.3614332210195788,
+    "info_free_revision_rel": 8.619373304106751e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0022326374719041585,
+    "total_revision_rel": 0.0022327236656371997,
+    "volume": 257.03352996046976
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.3838145620022753,
+    "fallbacks": 0,
+    "floor": 0.3838144824030846,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 219.29245
+   },
+   "B1": {
+    "S": 0.38381455656849417,
+    "fallbacks": 0,
+    "floor": 0.3838144824030846,
+    "info_free_revision_rel": 1.2314288844473862e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 4.156160296599802e-09,
+    "total_revision_rel": 1.6470449141073664e-08,
+    "volume": 219.29244689540914
+   },
+   "B1-MM": {
+    "S": 0.3838145564373483,
+    "fallbacks": 0,
+    "floor": 0.3838144824030846,
+    "info_free_revision_rel": 1.4312367822760323e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 1.292027569545728e-08,
+    "total_revision_rel": 1.560439539230605e-07,
+    "volume": 219.29244682047894
+   },
+   "B2": {
+    "S": 0.3838145564373483,
+    "fallbacks": 0,
+    "floor": 0.3838144824030846,
+    "info_free_revision_rel": 1.4282115868976124e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 1.292027530663802e-08,
+    "total_revision_rel": 1.5574143399639924e-07,
+    "volume": 219.29244682047897
+   },
+   "Oracle": {
+    "floor": 0.3838144824030846,
+    "volume": 219.29245
+   },
+   "RH-LR": {
+    "S": 0.3838145620022753,
+    "fallbacks": 0,
+    "floor": 0.3838144824030846,
+    "info_free_revision_rel": 1.4378212245498851e-16,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 1.296064202411164e-16,
+    "total_revision_rel": 2.733885426961049e-16,
+    "volume": 219.29245
+   },
+   "shock": {
+    "kind": "source",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5229002717940897,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.05151506064362651,
+    "total_revision_rel": 0.05151506064362651,
+    "volume": 325.761640325
+   },
+   "B1": {
+    "S": 0.5229002717940898,
+    "fallbacks": 0,
+    "floor": 0.4699998999999999,
+    "info_free_revision_rel": 8.34462727257225e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.05151512615732357,
+    "total_revision_rel": 0.051515209603596304,
+    "volume": 325.76164032500003
+   },
+   "B1-MM": {
+    "S": 0.5049556121713106,
+    "fallbacks": 0,
+    "floor": 0.4699998999999999,
+    "info_free_revision_rel": 0.1979885765062956,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.08406475586839991,
+    "total_revision_rel": 0.2820533323746955,
+    "volume": 314.58229682660476
+   },
+   "B2": {
+    "S": 0.5049556119834605,
+    "fallbacks": 0,
+    "floor": 0.46999989999999986,
+    "info_free_revision_rel": 0.18672972376911237,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.08406475565053335,
+    "total_revision_rel": 0.27079447941964574,
+    "volume": 314.5822967095761
+   },
+   "Oracle": {
+    "floor": 0.46999989999999997,
+    "volume": 327.37801726219493
+   },
+   "RH-LR": {
+    "S": 0.5229002717940897,
+    "fallbacks": 0,
+    "floor": 0.4699997999999999,
+    "info_free_revision_rel": 3.361816970894414e-17,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.05151506064362649,
+    "total_revision_rel": 0.05151506064362652,
+    "volume": 325.761640325
+   },
+   "shock": {
+    "kind": "source",
+    "s": 5
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5185838820973059,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.02190795694192463,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.02190795694192463,
+    "volume": 322.42952869399994
+   },
+   "B1": {
+    "S": 0.5301994463709732,
+    "fallbacks": 0,
+    "floor": 0.30799989999999994,
+    "info_free_revision_rel": 8.608613585287024e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0771242423026131,
+    "total_revision_rel": 0.07712432838874894,
+    "volume": 329.6515057811526
+   },
+   "B1-MM": {
+    "S": 0.5210966139573966,
+    "fallbacks": 0,
+    "floor": 0.30799989999999994,
+    "info_free_revision_rel": 0.27925849453419527,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.18681832274986473,
+    "total_revision_rel": 0.46607681728406003,
+    "volume": 323.99181972801136
+   },
+   "B2": {
+    "S": 0.525515963213299,
+    "fallbacks": 0,
+    "floor": 0.30799989999999994,
+    "info_free_revision_rel": 0.27304544619215987,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999998549415441,
+    "total_revision_rel": 0.37304543168631427,
+    "volume": 326.7395501278686
+   },
+   "Oracle": {
+    "floor": 0.30799989999999994,
+    "volume": 329.6514870348478
+   },
+   "RH-LR": {
+    "S": 0.5185838750866084,
+    "fallbacks": 0,
+    "floor": 0.3079999,
+    "info_free_revision_rel": 1.3222754628263016e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.02190795694192463,
+    "total_revision_rel": 0.02190797016467926,
+    "volume": 322.4295243350988
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 2
+   }
+  },
+  {
+   "B0": {
+    "S": 0.509002109174554,
+    "fallbacks": 0,
+    "floor": 0.3255813178294573,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 336.48312300000015
+   },
+   "B1": {
+    "S": 0.5090021006706876,
+    "fallbacks": 0,
+    "floor": 0.3361925964724519,
+    "info_free_revision_rel": 1.6706937693883387e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04361936121098259,
+    "total_revision_rel": 0.04361937791792028,
+    "volume": 336.48311737839765
+   },
+   "B1-MM": {
+    "S": 0.5090021091745538,
+    "fallbacks": 0,
+    "floor": 0.3361925964724519,
+    "info_free_revision_rel": 0.30701138702736636,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03837397207189243,
+    "total_revision_rel": 0.34538535909925877,
+    "volume": 336.483123
+   },
+   "B2": {
+    "S": 0.5090021091745538,
+    "fallbacks": 0,
+    "floor": 0.3361925964724519,
+    "info_free_revision_rel": 0.21316691510204477,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.058277552329323704,
+    "total_revision_rel": 0.27144446743136846,
+    "volume": 336.483123
+   },
+   "Oracle": {
+    "floor": 0.3361925964724519,
+    "volume": 336.4831230000001
+   },
+   "RH-LR": {
+    "S": 0.5090021091745538,
+    "fallbacks": 0,
+    "floor": 0.3361925964724519,
+    "info_free_revision_rel": 1.3197963864893824e-17,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.005983420633947181,
+    "total_revision_rel": 0.005983420633947194,
+    "volume": 336.483123
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.59015599107957,
+    "fallbacks": 0,
+    "floor": 0.03243841508120655,
+    "info_free_revision_rel": 0.01392206231258567,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.012525491798470496,
+    "total_revision_rel": 0.02644755411105617,
+    "volume": 379.44669602452035
+   },
+   "B1": {
+    "S": 0.6061882192130169,
+    "fallbacks": 0,
+    "floor": 0.3238998999999999,
+    "info_free_revision_rel": 3.365083512567263e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.05289512600406222,
+    "total_revision_rel": 0.05289546251241348,
+    "volume": 389.7547774252014
+   },
+   "B1-MM": {
+    "S": 0.6061882310184135,
+    "fallbacks": 0,
+    "floor": 0.3238998999999999,
+    "info_free_revision_rel": 0.16181520629714163,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.10381525641897786,
+    "total_revision_rel": 0.26563046271611945,
+    "volume": 389.7547850155991
+   },
+   "B2": {
+    "S": 0.6061882310684292,
+    "fallbacks": 0,
+    "floor": 0.3238998999999999,
+    "info_free_revision_rel": 0.1320544655312314,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09730965372458286,
+    "total_revision_rel": 0.22936411925581426,
+    "volume": 389.7547850477573
+   },
+   "Oracle": {
+    "floor": 0.3238998999999999,
+    "volume": 389.7547560245201
+   },
+   "RH-LR": {
+    "S": 0.5901559891233392,
+    "fallbacks": 0,
+    "floor": 0.32389989999999996,
+    "info_free_revision_rel": 2.121573029174018e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.026447554165481883,
+    "total_revision_rel": 0.026447575381212174,
+    "volume": 379.4466947667422
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5835291396262486,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.07706516386130792,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.058081243545470354,
+    "total_revision_rel": 0.13514640740677827,
+    "volume": 366.27540565199996
+   },
+   "B1": {
+    "S": 0.5835291321770473,
+    "fallbacks": 0,
+    "floor": 0.42999989999999993,
+    "info_free_revision_rel": 4.656571065274102e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.15385428549931032,
+    "total_revision_rel": 0.15385433206502094,
+    "volume": 366.2754009762108
+   },
+   "B1-MM": {
+    "S": 0.5835291321770473,
+    "fallbacks": 0,
+    "floor": 0.42999989999999993,
+    "info_free_revision_rel": 0.12516672006387855,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.17668712361334385,
+    "total_revision_rel": 0.3018538436772224,
+    "volume": 366.2754009762108
+   },
+   "B2": {
+    "S": 0.5835291321770473,
+    "fallbacks": 1,
+    "floor": 0.4299998999999999,
+    "info_free_revision_rel": 0.16384105417121203,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.1351464409835397,
+    "total_revision_rel": 0.2989874951547517,
+    "volume": 366.2754009762108
+   },
+   "Oracle": {
+    "floor": 0.42999989999999993,
+    "volume": 366.2753753724587
+   },
+   "RH-LR": {
+    "S": 0.5835291220637748,
+    "fallbacks": 1,
+    "floor": 0.4299997999999999,
+    "info_free_revision_rel": 1.860513822319109e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.135146418672003,
+    "total_revision_rel": 0.13514643727714123,
+    "volume": 366.2753946282108
+   },
+   "shock": {
+    "kind": "source",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.3834277739339887,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.04154759380960342,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.04154759380960342,
+    "volume": 239.61551876456753
+   },
+   "B1": {
+    "S": 0.40004883530308405,
+    "fallbacks": 0,
+    "floor": 0.30239989999999994,
+    "info_free_revision_rel": 1.7248472371723385e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.08309525792636038,
+    "total_revision_rel": 0.08309527517483276,
+    "volume": 250.0025186459563
+   },
+   "B1-MM": {
+    "S": 0.40004883601845975,
+    "fallbacks": 0,
+    "floor": 0.30239989999999994,
+    "info_free_revision_rel": 0.056709928190858294,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.13978742249445825,
+    "total_revision_rel": 0.1964973506853165,
+    "volume": 250.00251909301602
+   },
+   "B2": {
+    "S": 0.400048814432224,
+    "fallbacks": 0,
+    "floor": 0.3023998999999999,
+    "info_free_revision_rel": 0.07336869259636775,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999970446509855,
+    "total_revision_rel": 0.1733683970614663,
+    "volume": 250.00250560312972
+   },
+   "Oracle": {
+    "floor": 0.30239989999999994,
+    "volume": 250.00252199999994
+   },
+   "RH-LR": {
+    "S": 0.3834278049510659,
+    "fallbacks": 0,
+    "floor": 0.30239989999999994,
+    "info_free_revision_rel": 1.3286931315720698e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04154759446845406,
+    "total_revision_rel": 0.04154772733776721,
+    "volume": 239.6155381480696
+   },
+   "shock": {
+    "kind": "source",
+    "s": 2
+   }
+  },
+  {
+   "B0": {
+    "S": 0.7273929688996363,
+    "fallbacks": 0,
+    "floor": 0.4499998999999999,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 452.55335474465994
+   },
+   "B1": {
+    "S": 0.7273930107419015,
+    "fallbacks": 0,
+    "floor": 0.4499998999999999,
+    "info_free_revision_rel": 6.085601348589371e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.010916376868644162,
+    "total_revision_rel": 0.010916437724657647,
+    "volume": 452.55338077716
+   },
+   "B1-MM": {
+    "S": 0.7273929305104492,
+    "fallbacks": 0,
+    "floor": 0.4499998999999999,
+    "info_free_revision_rel": 0.1981359133955371,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.029375587907257597,
+    "total_revision_rel": 0.2275115013027947,
+    "volume": 452.5533308605201
+   },
+   "B2": {
+    "S": 0.7273929305104492,
+    "fallbacks": 0,
+    "floor": 0.4499998999999999,
+    "info_free_revision_rel": 0.19536152343105265,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.029375587907257236,
+    "total_revision_rel": 0.2247371113383099,
+    "volume": 452.5533308605201
+   },
+   "Oracle": {
+    "floor": 0.4499998999999999,
+    "volume": 452.5533547446599
+   },
+   "RH-LR": {
+    "S": 0.7273929688996363,
+    "fallbacks": 0,
+    "floor": 0.44999989999999984,
+    "info_free_revision_rel": 2.158853207974515e-17,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 2.158853207974515e-17,
+    "volume": 452.55335474465994
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 5
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5100254747699612,
+    "fallbacks": 0,
+    "floor": 0.338982966101695,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 314.3979615602008
+   },
+   "B1": {
+    "S": 0.5100255257725135,
+    "fallbacks": 0,
+    "floor": 0.38409359644496055,
+    "info_free_revision_rel": 6.803761904373846e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.020459592467777846,
+    "total_revision_rel": 0.02045966050539689,
+    "volume": 314.39799299999993
+   },
+   "B1-MM": {
+    "S": 0.5100255257725135,
+    "fallbacks": 0,
+    "floor": 0.38409359644496055,
+    "info_free_revision_rel": 0.15043362613973243,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.02302512992226342,
+    "total_revision_rel": 0.17345875606199584,
+    "volume": 314.39799299999993
+   },
+   "B2": {
+    "S": 0.5100255257725135,
+    "fallbacks": 0,
+    "floor": 0.38409359644496055,
+    "info_free_revision_rel": 0.15085416297292648,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.02302512992226307,
+    "total_revision_rel": 0.17387929289518955,
+    "volume": 314.39799299999993
+   },
+   "Oracle": {
+    "floor": 0.38409359644496055,
+    "volume": 314.3979615602009
+   },
+   "RH-LR": {
+    "S": 0.5100254719529446,
+    "fallbacks": 0,
+    "floor": 0.3840935964449606,
+    "info_free_revision_rel": 3.107514618802841e-17,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.003684179006631679,
+    "total_revision_rel": 0.00368417900663171,
+    "volume": 314.39795982369094
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5535050884025802,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.09628137700851208,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0510464176436052,
+    "total_revision_rel": 0.14732779465211732,
+    "volume": 355.1952853297038
+   },
+   "B1": {
+    "S": 0.553505046137392,
+    "fallbacks": 0,
+    "floor": 0.3449998999999999,
+    "info_free_revision_rel": 1.5360839429743445e-06,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.18037668391999867,
+    "total_revision_rel": 0.18037822000394166,
+    "volume": 355.1952582072872
+   },
+   "B1-MM": {
+    "S": 0.5535050488909293,
+    "fallbacks": 0,
+    "floor": 0.3449998999999999,
+    "info_free_revision_rel": 0.03473280605710647,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.2338778838244128,
+    "total_revision_rel": 0.26861068988151926,
+    "volume": 355.1952599742872
+   },
+   "B2": {
+    "S": 0.5535050488909296,
+    "fallbacks": 1,
+    "floor": 0.3449998999999999,
+    "info_free_revision_rel": 0.12217612782101751,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.1473278026188943,
+    "total_revision_rel": 0.26950393043991183,
+    "volume": 355.1952599742873
+   },
+   "Oracle": {
+    "floor": 0.3449998999999999,
+    "volume": 358.6079451392019
+   },
+   "RH-LR": {
+    "S": 0.5535050759682365,
+    "fallbacks": 1,
+    "floor": 0.3449998999999999,
+    "info_free_revision_rel": 1.2431927299747058e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.1473278026188943,
+    "total_revision_rel": 0.14732792693816732,
+    "volume": 355.1952773503367
+   },
+   "shock": {
+    "kind": "source",
+    "s": 1
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5246387635832983,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.0660115417696829,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03083966257110279,
+    "total_revision_rel": 0.09685120434078567,
+    "volume": 323.4502905243751
+   },
+   "B1": {
+    "S": 0.5354325862463586,
+    "fallbacks": 0,
+    "floor": 0.23399989999999996,
+    "info_free_revision_rel": 3.3189131719198575e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.26038496228692565,
+    "total_revision_rel": 0.26038499547605737,
+    "volume": 330.104898072605
+   },
+   "B1-MM": {
+    "S": 0.5354325739460484,
+    "fallbacks": 0,
+    "floor": 0.23399989999999996,
+    "info_free_revision_rel": 0.08892904118236031,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.2314412015126085,
+    "total_revision_rel": 0.32037024269496883,
+    "volume": 330.1048904892177
+   },
+   "B2": {
+    "S": 0.5354325739460484,
+    "fallbacks": 0,
+    "floor": 0.23399989999999996,
+    "info_free_revision_rel": 0.1374654869073523,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999998987959913,
+    "total_revision_rel": 0.23746547678695146,
+    "volume": 330.1048904892177
+   },
+   "Oracle": {
+    "floor": 0.23399989999999996,
+    "volume": 332.86563871343276
+   },
+   "RH-LR": {
+    "S": 0.5246387918599699,
+    "fallbacks": 0,
+    "floor": 0.2339999,
+    "info_free_revision_rel": 5.5365313395491783e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09685121186029852,
+    "total_revision_rel": 0.0968512672256119,
+    "volume": 323.45030795750864
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5926506238427014,
+    "fallbacks": 0,
+    "floor": 0.09019442804304809,
+    "info_free_revision_rel": 0.04750867627704296,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.04750867627704296,
+    "volume": 358.49436236245003
+   },
+   "B1": {
+    "S": 0.5926506276793685,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 2.3377204513298052e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.047508678607678045,
+    "total_revision_rel": 0.04750870198488255,
+    "volume": 358.49436468325
+   },
+   "B1-MM": {
+    "S": 0.5926506188459398,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 0.14896122374215712,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.06001018897409138,
+    "total_revision_rel": 0.2089714127162485,
+    "volume": 358.494359339909
+   },
+   "B2": {
+    "S": 0.5926506188126915,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 0.12276365119486075,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.060010185111444056,
+    "total_revision_rel": 0.18277383630630478,
+    "volume": 358.49435931979707
+   },
+   "Oracle": {
+    "floor": 0.4099999,
+    "volume": 358.49436415055993
+   },
+   "RH-LR": {
+    "S": 0.5926506073249262,
+    "fallbacks": 0,
+    "floor": 0.40999979999999986,
+    "info_free_revision_rel": 3.9005871032178564e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04750867855803498,
+    "total_revision_rel": 0.04750871756390602,
+    "volume": 358.4943523708479
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.6362443264718747,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 403.75555962443985
+   },
+   "B1": {
+    "S": 0.6362443072046918,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 1.319847774082461e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.030398996907768067,
+    "total_revision_rel": 0.030399128892545476,
+    "volume": 403.7555473976398
+   },
+   "B1-MM": {
+    "S": 0.6362442988420905,
+    "fallbacks": 0,
+    "floor": 0.3999998999999999,
+    "info_free_revision_rel": 0.2635976297731545,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.019703079466659976,
+    "total_revision_rel": 0.2833007092398145,
+    "volume": 403.7555420907999
+   },
+   "B2": {
+    "S": 0.6362442988420904,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 0.2618656389528878,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.019703079475391017,
+    "total_revision_rel": 0.28156871842827885,
+    "volume": 403.75554209079985
+   },
+   "Oracle": {
+    "floor": 0.3999999,
+    "volume": 403.7555596244399
+   },
+   "RH-LR": {
+    "S": 0.6362443264718747,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 8.799169681044438e-18,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 8.799169681044438e-18,
+    "volume": 403.75555962443985
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.6874199355946474,
+    "fallbacks": 0,
+    "floor": 0.4054053153153152,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 443.83955561604
+   },
+   "B1": {
+    "S": 0.6874199355946474,
+    "fallbacks": 0,
+    "floor": 0.43231809014471506,
+    "info_free_revision_rel": 3.902193701531034e-17,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0052498881977639305,
+    "total_revision_rel": 0.0052498881977639696,
+    "volume": 443.83955561604
+   },
+   "B1-MM": {
+    "S": 0.6874199034453119,
+    "fallbacks": 0,
+    "floor": 0.43231809014471506,
+    "info_free_revision_rel": 0.09252965426460073,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0052498881977639305,
+    "total_revision_rel": 0.09777954246236466,
+    "volume": 443.83953485850003
+   },
+   "B2": {
+    "S": 0.6874199034453119,
+    "fallbacks": 0,
+    "floor": 0.43231809014471506,
+    "info_free_revision_rel": 0.0925296542646047,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.005249888197763929,
+    "total_revision_rel": 0.09777954246236863,
+    "volume": 443.83953485850003
+   },
+   "Oracle": {
+    "floor": 0.43231809014471506,
+    "volume": 443.8395556160401
+   },
+   "RH-LR": {
+    "S": 0.6874199355946474,
+    "fallbacks": 0,
+    "floor": 0.4323180901447151,
+    "info_free_revision_rel": 4.0022499502882395e-18,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.005249888197763951,
+    "total_revision_rel": 0.005249888197763955,
+    "volume": 443.83955561604
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 5
+   }
+  },
+  {
+   "B0": {
+    "S": 0.46179335532516497,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 293.97765000000004
+   },
+   "B1": {
+    "S": 0.46179334846671477,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 1.244224742890587e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 2.409525773089737e-09,
+    "total_revision_rel": 1.4851773201995608e-08,
+    "volume": 293.97764563391064
+   },
+   "B1-MM": {
+    "S": 0.4617933475786971,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 1.4769487541397118e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 1.641088073341401e-08,
+    "total_revision_rel": 1.6410575614738518e-07,
+    "volume": 293.9776450685986
+   },
+   "B2": {
+    "S": 0.46179334757869717,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 1.474738279421606e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 1.64108806850741e-08,
+    "total_revision_rel": 1.6388470862723471e-07,
+    "volume": 293.97764506859863
+   },
+   "Oracle": {
+    "floor": 0.4099999,
+    "volume": 293.97765000000004
+   },
+   "RH-LR": {
+    "S": 0.46179335532516497,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 3.927618122024455e-17,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 3.927618122024455e-17,
+    "volume": 293.97765000000004
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.6606961644260698,
+    "fallbacks": 0,
+    "floor": 0.49999991935483873,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 421.0923218907637
+   },
+   "B1": {
+    "S": 0.6606962304956928,
+    "fallbacks": 0,
+    "floor": 0.5299999,
+    "info_free_revision_rel": 8.586480866537003e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.027211600165174894,
+    "total_revision_rel": 0.02721168602998356,
+    "volume": 421.09236400000003
+   },
+   "B1-MM": {
+    "S": 0.6606961912105337,
+    "fallbacks": 0,
+    "floor": 0.5299999,
+    "info_free_revision_rel": 0.17545986901966346,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.038458092137907386,
+    "total_revision_rel": 0.21391796115757084,
+    "volume": 421.09233896174527
+   },
+   "B2": {
+    "S": 0.6606961912105337,
+    "fallbacks": 0,
+    "floor": 0.5299999,
+    "info_free_revision_rel": 0.17545986901966348,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0384580921379108,
+    "total_revision_rel": 0.21391796115757428,
+    "volume": 421.09233896174527
+   },
+   "Oracle": {
+    "floor": 0.5299999,
+    "volume": 421.09232189076357
+   },
+   "RH-LR": {
+    "S": 0.6606961622414929,
+    "fallbacks": 0,
+    "floor": 0.5299998,
+    "info_free_revision_rel": 5.341912248664813e-09,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0041308514023318125,
+    "total_revision_rel": 0.004130856744244061,
+    "volume": 421.09232049843143
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.7074036997349593,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.013240448400649939,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04696569583995766,
+    "total_revision_rel": 0.0602061442406076,
+    "volume": 435.05327533699995
+   },
+   "B1": {
+    "S": 0.7074037074489202,
+    "fallbacks": 0,
+    "floor": 0.3999998999999999,
+    "info_free_revision_rel": 5.8149146020936855e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.06020619214166875,
+    "total_revision_rel": 0.06020625029081477,
+    "volume": 435.053280081086
+   },
+   "B1-MM": {
+    "S": 0.7074036552809854,
+    "fallbacks": 0,
+    "floor": 0.3999998999999999,
+    "info_free_revision_rel": 0.1556759134286164,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0602062014299693,
+    "total_revision_rel": 0.21588211485858572,
+    "volume": 435.053247997806
+   },
+   "B2": {
+    "S": 0.7074036552809851,
+    "fallbacks": 0,
+    "floor": 0.39999989999999985,
+    "info_free_revision_rel": 0.10263895992130004,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.06020620093564353,
+    "total_revision_rel": 0.1628451608569436,
+    "volume": 435.0532479978059
+   },
+   "Oracle": {
+    "floor": 0.3999998999999999,
+    "volume": 435.0532414946714
+   },
+   "RH-LR": {
+    "S": 0.7074036986239766,
+    "fallbacks": 0,
+    "floor": 0.3999998999999999,
+    "info_free_revision_rel": 1.1511757326810434e-17,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.06020614571656094,
+    "total_revision_rel": 0.06020614571656095,
+    "volume": 435.0532746537456
+   },
+   "shock": {
+    "kind": "source",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5622092007701773,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 336.02141999999986
+   },
+   "B1": {
+    "S": 0.56220918944856,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 2.854677220506168e-16,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.01659749372972693,
+    "total_revision_rel": 0.016597493729727218,
+    "volume": 336.0214132332911
+   },
+   "B1-MM": {
+    "S": 0.5622091586282023,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 0.1510442866697857,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.07985466303386822,
+    "total_revision_rel": 0.23089894970365393,
+    "volume": 336.0213948125674
+   },
+   "B2": {
+    "S": 0.562209158661415,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 0.14859600560745742,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.07858934236871486,
+    "total_revision_rel": 0.22718534797617226,
+    "volume": 336.02139483241797
+   },
+   "Oracle": {
+    "floor": 0.3999999,
+    "volume": 336.02141999999986
+   },
+   "RH-LR": {
+    "S": 0.5622092007701773,
+    "fallbacks": 0,
+    "floor": 0.3999998999999999,
+    "info_free_revision_rel": 3.964829472925233e-18,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 3.964829472925233e-18,
+    "volume": 336.02141999999986
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 5
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5662471619868014,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.030535644456352755,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.010229167620119231,
+    "total_revision_rel": 0.040764812076471986,
+    "volume": 340.9544036471127
+   },
+   "B1": {
+    "S": 0.5865986927099791,
+    "fallbacks": 0,
+    "floor": 0.5024999000000001,
+    "info_free_revision_rel": 5.261487281099578e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0752407249824951,
+    "total_revision_rel": 0.0752412511312232,
+    "volume": 353.2086708414597
+   },
+   "B1-MM": {
+    "S": 0.5865986822102531,
+    "fallbacks": 0,
+    "floor": 0.5024999000000001,
+    "info_free_revision_rel": 0.09030833806858037,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.1558856054781128,
+    "total_revision_rel": 0.2461939435466932,
+    "volume": 353.2086645192597
+   },
+   "B2": {
+    "S": 0.5865986822102531,
+    "fallbacks": 0,
+    "floor": 0.5024999000000001,
+    "info_free_revision_rel": 0.1462618891727707,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999998465302892,
+    "total_revision_rel": 0.2462618738257996,
+    "volume": 353.20866451925974
+   },
+   "Oracle": {
+    "floor": 0.5024999000000001,
+    "volume": 355.44401199999993
+   },
+   "RH-LR": {
+    "S": 0.5662471575132519,
+    "fallbacks": 0,
+    "floor": 0.5024998999999999,
+    "info_free_revision_rel": 5.593058740500069e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.040764814154639666,
+    "total_revision_rel": 0.04076487008522707,
+    "volume": 340.9544009534544
+   },
+   "shock": {
+    "kind": "source",
+    "s": 1
+   }
+  },
+  {
+   "B0": {
+    "S": 0.3375642974621205,
+    "fallbacks": 0,
+    "floor": 0.3012636837368995,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 202.82219999999998
+   },
+   "B1": {
+    "S": 0.3375642974621206,
+    "fallbacks": 0,
+    "floor": 0.323572002980236,
+    "info_free_revision_rel": 7.33911092028113e-09,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.018414512142210005,
+    "total_revision_rel": 0.018414519481320925,
+    "volume": 202.8222
+   },
+   "B1-MM": {
+    "S": 0.33756429683039696,
+    "fallbacks": 0,
+    "floor": 0.32357192978647353,
+    "info_free_revision_rel": 2.2793616415151534e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.018414451864665286,
+    "total_revision_rel": 0.018414679800829437,
+    "volume": 202.82219962043507
+   },
+   "B2": {
+    "S": 0.33756429746212063,
+    "fallbacks": 0,
+    "floor": 0.3235719262688503,
+    "info_free_revision_rel": 2.2709971711332228e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.01841449421877329,
+    "total_revision_rel": 0.018414721318490406,
+    "volume": 202.82220000000004
+   },
+   "Oracle": {
+    "floor": 0.3375641974621205,
+    "volume": 202.8222
+   },
+   "RH-LR": {
+    "S": 0.3375642974621206,
+    "fallbacks": 0,
+    "floor": 0.32357200193550006,
+    "info_free_revision_rel": 2.1895493188125494e-18,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.018414475262619745,
+    "total_revision_rel": 0.01841447526261975,
+    "volume": 202.8222
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.48508869239943186,
+    "fallbacks": 0,
+    "floor": 0.42241370689655167,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 272.76284927500006
+   },
+   "B1": {
+    "S": 0.48508868657031856,
+    "fallbacks": 0,
+    "floor": 0.47624083392038297,
+    "info_free_revision_rel": 1.5128487507510155e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03615757164452745,
+    "total_revision_rel": 0.03615758677301495,
+    "volume": 272.76284599731997
+   },
+   "B1-MM": {
+    "S": 0.4850886856429672,
+    "fallbacks": 0,
+    "floor": 0.47624083392038297,
+    "info_free_revision_rel": 0.01869823792613506,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04450324939099042,
+    "total_revision_rel": 0.06320148731712548,
+    "volume": 272.7628454758751
+   },
+   "B2": {
+    "S": 0.4850886856429671,
+    "fallbacks": 0,
+    "floor": 0.47624083392038297,
+    "info_free_revision_rel": 0.01869823792612934,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04450324939098495,
+    "total_revision_rel": 0.06320148731711428,
+    "volume": 272.76284547587505
+   },
+   "Oracle": {
+    "floor": 0.47624083392038297,
+    "volume": 272.76284999999996
+   },
+   "RH-LR": {
+    "S": 0.4850886782494675,
+    "fallbacks": 0,
+    "floor": 0.47624083392038286,
+    "info_free_revision_rel": 1.7572083242902924e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03454975900627164,
+    "total_revision_rel": 0.03454977657835488,
+    "volume": 272.7628413185487
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 2
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5659030842588996,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 367.43125225687106
+   },
+   "B1": {
+    "S": 0.5659031254567537,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 8.620459937788166e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03557052985946032,
+    "total_revision_rel": 0.035570616064059694,
+    "volume": 367.4312790059374
+   },
+   "B1-MM": {
+    "S": 0.5659031313390344,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 0.19887562279547955,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.11137929459517128,
+    "total_revision_rel": 0.3102549173906508,
+    "volume": 367.4312828252023
+   },
+   "B2": {
+    "S": 0.5659031312799541,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 0.19243682319411148,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999961456154836,
+    "total_revision_rel": 0.29243643775565986,
+    "volume": 367.4312827868424
+   },
+   "Oracle": {
+    "floor": 0.39999989999999996,
+    "volume": 367.43125225687106
+   },
+   "RH-LR": {
+    "S": 0.5659030842588996,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 367.43125225687106
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.46413189475791916,
+    "fallbacks": 0,
+    "floor": 0.35225893203932995,
+    "info_free_revision_rel": 0.009582629829081946,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.009582629829081946,
+    "volume": 301.2912194821032
+   },
+   "B1": {
+    "S": 0.46862252162730983,
+    "fallbacks": 0,
+    "floor": 0.40999989999999986,
+    "info_free_revision_rel": 1.3383878313551614e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0191653044136713,
+    "total_revision_rel": 0.019165317797549614,
+    "volume": 304.20630991436815
+   },
+   "B1-MM": {
+    "S": 0.4626394728375536,
+    "fallbacks": 0,
+    "floor": 0.40999989999999986,
+    "info_free_revision_rel": 0.3084906410085191,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09276452613481911,
+    "total_revision_rel": 0.40125516714333825,
+    "volume": 300.3224137924979
+   },
+   "B2": {
+    "S": 0.46368102274093753,
+    "fallbacks": 0,
+    "floor": 0.40999989999999986,
+    "info_free_revision_rel": 0.2313330782374128,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09059591806011645,
+    "total_revision_rel": 0.32192899629752925,
+    "volume": 300.9985359122796
+   },
+   "Oracle": {
+    "floor": 0.4099999,
+    "volume": 304.20631599999996
+   },
+   "RH-LR": {
+    "S": 0.46413189475791916,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.009582629829081934,
+    "total_revision_rel": 0.009582629829081934,
+    "volume": 301.2912194821032
+   },
+   "shock": {
+    "kind": "source",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5444513110058223,
+    "fallbacks": 0,
+    "floor": 0.33884289256198347,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 372.7043627295601
+   },
+   "B1": {
+    "S": 0.5463660331749424,
+    "fallbacks": 0,
+    "floor": 0.37884955455571284,
+    "info_free_revision_rel": 4.861729992200092e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0433401080853259,
+    "total_revision_rel": 0.043340156702625816,
+    "volume": 374.01508655632006
+   },
+   "B1-MM": {
+    "S": 0.5463660331749424,
+    "fallbacks": 0,
+    "floor": 0.37884955455571284,
+    "info_free_revision_rel": 0.0722578631504763,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04376149109510192,
+    "total_revision_rel": 0.11601935424557823,
+    "volume": 374.01508655632006
+   },
+   "B2": {
+    "S": 0.5463660331749423,
+    "fallbacks": 0,
+    "floor": 0.37884955455571284,
+    "info_free_revision_rel": 0.07225786315049634,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.043761491095101905,
+    "total_revision_rel": 0.11601935424559824,
+    "volume": 374.01508655632
+   },
+   "Oracle": {
+    "floor": 0.37884955455571284,
+    "volume": 374.0150625984899
+   },
+   "RH-LR": {
+    "S": 0.5444513118276755,
+    "fallbacks": 0,
+    "floor": 0.37884955455571284,
+    "info_free_revision_rel": 1.1915320942253107e-18,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.014320923232373512,
+    "total_revision_rel": 0.014320923232373512,
+    "volume": 372.70436329215994
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.40522703204916544,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.025603564631631874,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.025603564631631874,
+    "volume": 248.19750485979336
+   },
+   "B1": {
+    "S": 0.4158749096406712,
+    "fallbacks": 0,
+    "floor": 0.2989999,
+    "info_free_revision_rel": 2.5106007537812494e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.10284169744380885,
+    "total_revision_rel": 0.10284172254981638,
+    "volume": 254.71922340581472
+   },
+   "B1-MM": {
+    "S": 0.41587491224346507,
+    "fallbacks": 0,
+    "floor": 0.2989999,
+    "info_free_revision_rel": 0.11289708012760753,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.16727320541106502,
+    "total_revision_rel": 0.28017028553867257,
+    "volume": 254.71922499999994
+   },
+   "B2": {
+    "S": 0.41587491224346523,
+    "fallbacks": 0,
+    "floor": 0.2989999,
+    "info_free_revision_rel": 0.18017032940421432,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999995744565472,
+    "total_revision_rel": 0.28017028684986905,
+    "volume": 254.71922500000002
+   },
+   "Oracle": {
+    "floor": 0.2989999,
+    "volume": 254.71922499999997
+   },
+   "RH-LR": {
+    "S": 0.40522702741375205,
+    "fallbacks": 0,
+    "floor": 0.2989999,
+    "info_free_revision_rel": 3.614869315158906e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.025603566169650156,
+    "total_revision_rel": 0.025603602318343306,
+    "volume": 248.19750202064898
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 2
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5695173071747024,
+    "fallbacks": 0,
+    "floor": 0.3636367693851837,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 328.43106315689033
+   },
+   "B1": {
+    "S": 0.5695173545136794,
+    "fallbacks": 0,
+    "floor": 0.4249007770114894,
+    "info_free_revision_rel": 9.138503214648277e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.070317608744213,
+    "total_revision_rel": 0.07031770012924515,
+    "volume": 328.43109045648305
+   },
+   "B1-MM": {
+    "S": 0.5695173112950931,
+    "fallbacks": 0,
+    "floor": 0.4249007770114894,
+    "info_free_revision_rel": 0.15368108075512582,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.10231759956929422,
+    "total_revision_rel": 0.25599868032442,
+    "volume": 328.4310655330504
+   },
+   "B2": {
+    "S": 0.5695173112950931,
+    "fallbacks": 0,
+    "floor": 0.4249007770114894,
+    "info_free_revision_rel": 0.1286121683906423,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09622931745694753,
+    "total_revision_rel": 0.22484148584758984,
+    "volume": 328.4310655330504
+   },
+   "Oracle": {
+    "floor": 0.4249007770114894,
+    "volume": 328.43106315689033
+   },
+   "RH-LR": {
+    "S": 0.5695172909533713,
+    "fallbacks": 0,
+    "floor": 0.4249007770114894,
+    "info_free_revision_rel": 9.481033989475752e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0056996893979723694,
+    "total_revision_rel": 0.005699784208312264,
+    "volume": 328.43105380232123
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 2
+   }
+  },
+  {
+   "B0": {
+    "S": 0.39318797175411996,
+    "fallbacks": 0,
+    "floor": 0.3414633333333333,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 256.309645
+   },
+   "B1": {
+    "S": 0.3931879652630369,
+    "fallbacks": 0,
+    "floor": 0.36295236814563714,
+    "info_free_revision_rel": 1.93976066179545e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04875582078918522,
+    "total_revision_rel": 0.04875584018679184,
+    "volume": 256.3096407686213
+   },
+   "B1-MM": {
+    "S": 0.39318797175411996,
+    "fallbacks": 0,
+    "floor": 0.3629523681456371,
+    "info_free_revision_rel": 0.0020206151908685583,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03808077424783727,
+    "total_revision_rel": 0.04010138943870582,
+    "volume": 256.309645
+   },
+   "B2": {
+    "S": 0.39318797175411996,
+    "fallbacks": 0,
+    "floor": 0.3629523681456371,
+    "info_free_revision_rel": 0.002020615190868144,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03808080071623971,
+    "total_revision_rel": 0.040101415907107855,
+    "volume": 256.309645
+   },
+   "Oracle": {
+    "floor": 0.36295236814563714,
+    "volume": 256.30964500000005
+   },
+   "RH-LR": {
+    "S": 0.39318797175412007,
+    "fallbacks": 0,
+    "floor": 0.3629523681456372,
+    "info_free_revision_rel": 6.9305110987932214e-18,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.037505172769564464,
+    "total_revision_rel": 0.03750517276956447,
+    "volume": 256.30964500000005
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.6675071934665763,
+    "fallbacks": 0,
+    "floor": 0.4099998999999999,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 389.18366108163
+   },
+   "B1": {
+    "S": 0.6682700593528864,
+    "fallbacks": 0,
+    "floor": 0.4099998999999999,
+    "info_free_revision_rel": 1.1607326118006221e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0063013930450878585,
+    "total_revision_rel": 0.006301509118349038,
+    "volume": 389.62844271313065
+   },
+   "B1-MM": {
+    "S": 0.6682700511396892,
+    "fallbacks": 0,
+    "floor": 0.4099998999999999,
+    "info_free_revision_rel": 0.06711464379452046,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03360223430331773,
+    "total_revision_rel": 0.1007168780978382,
+    "volume": 389.62843792450485
+   },
+   "B2": {
+    "S": 0.6682700511396892,
+    "fallbacks": 0,
+    "floor": 0.4099998999999999,
+    "info_free_revision_rel": 0.0675547294086069,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.033602235072522475,
+    "total_revision_rel": 0.10115696448112937,
+    "volume": 389.62843792450485
+   },
+   "Oracle": {
+    "floor": 0.4099998999999999,
+    "volume": 389.62846103715015
+   },
+   "RH-LR": {
+    "S": 0.6675071934665762,
+    "fallbacks": 0,
+    "floor": 0.4099998999999997,
+    "info_free_revision_rel": 9.128630089266083e-18,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 9.128630089266083e-18,
+    "volume": 389.18366108162996
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 5
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5994326555869385,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.06992066748750614,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.019305382702495703,
+    "total_revision_rel": 0.08922605019000185,
+    "volume": 349.05562967483013
+   },
+   "B1": {
+    "S": 0.6074428695124972,
+    "fallbacks": 0,
+    "floor": 0.2959999000000001,
+    "info_free_revision_rel": 8.531944857557504e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.10379973330975127,
+    "total_revision_rel": 0.10379981862919985,
+    "volume": 353.72005734582217
+   },
+   "B1-MM": {
+    "S": 0.6074428695124972,
+    "fallbacks": 0,
+    "floor": 0.2959999000000001,
+    "info_free_revision_rel": 0.10882165512652696,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.23459276559668696,
+    "total_revision_rel": 0.34341442072321393,
+    "volume": 353.72005734582217
+   },
+   "B2": {
+    "S": 0.6074428695124972,
+    "fallbacks": 0,
+    "floor": 0.2959999000000001,
+    "info_free_revision_rel": 0.18726230719583772,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999999956003999,
+    "total_revision_rel": 0.2872623067558777,
+    "volume": 353.72005734582217
+   },
+   "Oracle": {
+    "floor": 0.2959999000000001,
+    "volume": 353.7200326279932
+   },
+   "RH-LR": {
+    "S": 0.599432646491241,
+    "fallbacks": 0,
+    "floor": 0.2959999,
+    "info_free_revision_rel": 1.381994170342927e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.08922605019000186,
+    "total_revision_rel": 0.08922606400994357,
+    "volume": 349.05562437831446
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 1
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5289523367501701,
+    "fallbacks": 0,
+    "floor": 0.43103439655172404,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 345.551232
+   },
+   "B1": {
+    "S": 0.5289523283122438,
+    "fallbacks": 0,
+    "floor": 0.4687248988107542,
+    "info_free_revision_rel": 1.5952148942801874e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.05953086545194523,
+    "total_revision_rel": 0.05953088140409417,
+    "volume": 345.55122648771544
+   },
+   "B1-MM": {
+    "S": 0.5289523301975927,
+    "fallbacks": 0,
+    "floor": 0.4687248988107542,
+    "info_free_revision_rel": 0.0497004588309469,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0996115662988406,
+    "total_revision_rel": 0.1493120251297875,
+    "volume": 345.55122771936635
+   },
+   "B2": {
+    "S": 0.5289523301975927,
+    "fallbacks": 0,
+    "floor": 0.4687248988107542,
+    "info_free_revision_rel": 0.04970042078887792,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09961156629883965,
+    "total_revision_rel": 0.1493119870877176,
+    "volume": 345.55122771936635
+   },
+   "Oracle": {
+    "floor": 0.4687248988107542,
+    "volume": 345.551232
+   },
+   "RH-LR": {
+    "S": 0.5289523039869485,
+    "fallbacks": 0,
+    "floor": 0.46872489881075424,
+    "info_free_revision_rel": 5.814792070927349e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.009150284288735367,
+    "total_revision_rel": 0.009150342436656076,
+    "volume": 345.551210596613
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 1
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5639007201595023,
+    "fallbacks": 0,
+    "floor": 0.3913042608695652,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 376.58756234123985
+   },
+   "B1": {
+    "S": 0.5639007228956044,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 4.983206223945674e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.05347220933960829,
+    "total_revision_rel": 0.05347225917167053,
+    "volume": 376.58756416847996
+   },
+   "B1-MM": {
+    "S": 0.5639007228956044,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 0.19163578504900192,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.03673390607813141,
+    "total_revision_rel": 0.22836969112713335,
+    "volume": 376.58756416847996
+   },
+   "B2": {
+    "S": 0.563900725805513,
+    "fallbacks": 0,
+    "floor": 0.3999999,
+    "info_free_revision_rel": 0.16378381687562776,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.033393419278949496,
+    "total_revision_rel": 0.19717723615457727,
+    "volume": 376.5875661117925
+   },
+   "Oracle": {
+    "floor": 0.3999999,
+    "volume": 376.58756234123996
+   },
+   "RH-LR": {
+    "S": 0.5639007020068473,
+    "fallbacks": 0,
+    "floor": 0.39999979999999996,
+    "info_free_revision_rel": 2.3507767371110866e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.003613428000529448,
+    "total_revision_rel": 0.0036134515082968193,
+    "volume": 376.58755021842484
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 4
+   }
+  },
+  {
+   "B0": {
+    "S": 0.4280583757217487,
+    "fallbacks": 0,
+    "floor": 0.4099999000000001,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 249.09573
+   },
+   "B1": {
+    "S": 0.42805836972782285,
+    "fallbacks": 0,
+    "floor": 0.4099999000000001,
+    "info_free_revision_rel": 2.1935283135904218e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 7.056235894823946e-08,
+    "total_revision_rel": 9.249764208414368e-08,
+    "volume": 249.09572651201466
+   },
+   "B1-MM": {
+    "S": 0.4280583710280615,
+    "fallbacks": 0,
+    "floor": 0.4099999000000001,
+    "info_free_revision_rel": 0.05787644944874423,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04276325906019958,
+    "total_revision_rel": 0.10063970850894381,
+    "volume": 249.0957272686495
+   },
+   "B2": {
+    "S": 0.4280583710280615,
+    "fallbacks": 0,
+    "floor": 0.4099999000000001,
+    "info_free_revision_rel": 0.05787644944874488,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04276325906020015,
+    "total_revision_rel": 0.10063970850894502,
+    "volume": 249.0957272686495
+   },
+   "Oracle": {
+    "floor": 0.4099999000000001,
+    "volume": 249.09573
+   },
+   "RH-LR": {
+    "S": 0.4280583757217487,
+    "fallbacks": 0,
+    "floor": 0.4099999000000001,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 249.09573
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.47818517177146136,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.10190000063438867,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04743248668375909,
+    "total_revision_rel": 0.14933248731814777,
+    "volume": 304.9004292249192
+   },
+   "B1": {
+    "S": 0.5621293379948255,
+    "fallbacks": 0,
+    "floor": 0.20399989999999998,
+    "info_free_revision_rel": 1.5087210920830637e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.30071497728749225,
+    "total_revision_rel": 0.30071512815960144,
+    "volume": 358.4249084922606
+   },
+   "B1-MM": {
+    "S": 0.5621293374143636,
+    "fallbacks": 0,
+    "floor": 0.20399989999999998,
+    "info_free_revision_rel": 1.0389542343191139e-06,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.4166855139113175,
+    "total_revision_rel": 0.4166865528655518,
+    "volume": 358.42490812214646
+   },
+   "B2": {
+    "S": 0.5536619852235536,
+    "fallbacks": 1,
+    "floor": 0.20399989999999998,
+    "info_free_revision_rel": 0.15313929823165787,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.1493324975993552,
+    "total_revision_rel": 0.3024717958310131,
+    "volume": 353.02595501824226
+   },
+   "Oracle": {
+    "floor": 0.20399989999999998,
+    "volume": 358.4248771575089
+   },
+   "RH-LR": {
+    "S": 0.4781852141515307,
+    "fallbacks": 1,
+    "floor": 0.20399989999999996,
+    "info_free_revision_rel": 1.3313622979471968e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.1493324975993552,
+    "total_revision_rel": 0.14933263073558503,
+    "volume": 304.900456247299
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 1
+   }
+  },
+  {
+   "B0": {
+    "S": 0.6090528864920378,
+    "fallbacks": 0,
+    "floor": 0.4285713492063493,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 412.0068587993099
+   },
+   "B1": {
+    "S": 0.6090529044326782,
+    "fallbacks": 0,
+    "floor": 0.47146637245487166,
+    "info_free_revision_rel": 1.4018985317783815e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.06967746311605666,
+    "total_revision_rel": 0.06967760330590983,
+    "volume": 412.00687093564005
+   },
+   "B1-MM": {
+    "S": 0.6090529073997949,
+    "fallbacks": 0,
+    "floor": 0.47146637245487166,
+    "info_free_revision_rel": 0.1937531995740879,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.07722532617749064,
+    "total_revision_rel": 0.27097852575157855,
+    "volume": 412.0068729428096
+   },
+   "B2": {
+    "S": 0.6090529073997949,
+    "fallbacks": 0,
+    "floor": 0.4714663724548717,
+    "info_free_revision_rel": 0.19375319957408058,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.07722532617748358,
+    "total_revision_rel": 0.2709785257515641,
+    "volume": 412.0068729428096
+   },
+   "Oracle": {
+    "floor": 0.47146637245487166,
+    "volume": 412.00685879930984
+   },
+   "RH-LR": {
+    "S": 0.6090528687510883,
+    "fallbacks": 0,
+    "floor": 0.4714663724548717,
+    "info_free_revision_rel": 2.1557369755651575e-17,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.01477108011596658,
+    "total_revision_rel": 0.014771080115966603,
+    "volume": 412.006846798065
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 2
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5804322586155539,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 379.2037079999999
+   },
+   "B1": {
+    "S": 0.5804322583844241,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 1.2592950637930911e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04689077562132423,
+    "total_revision_rel": 0.04689078821427488,
+    "volume": 379.20370784899995
+   },
+   "B1-MM": {
+    "S": 0.5804322397204388,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 0.2595596867178059,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.20572598163041517,
+    "total_revision_rel": 0.46528566834822105,
+    "volume": 379.20369565558315
+   },
+   "B2": {
+    "S": 0.5804322398593291,
+    "fallbacks": 0,
+    "floor": 0.3999998999999999,
+    "info_free_revision_rel": 0.0999999090547244,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999965923783341,
+    "total_revision_rel": 0.1999995682925578,
+    "volume": 379.20369574632196
+   },
+   "Oracle": {
+    "floor": 0.39999989999999996,
+    "volume": 379.2037080000001
+   },
+   "RH-LR": {
+    "S": 0.5804322586155539,
+    "fallbacks": 0,
+    "floor": 0.39999989999999996,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 379.2037079999999
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 2
+   }
+  },
+  {
+   "B0": {
+    "S": 0.4750383328223067,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.01958424716797644,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0035175575990960867,
+    "total_revision_rel": 0.02310180476707253,
+    "volume": 270.22080524264095
+   },
+   "B1": {
+    "S": 0.48627208572807296,
+    "fallbacks": 0,
+    "floor": 0.39759989999999995,
+    "info_free_revision_rel": 4.010239805362663e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.04620357094345422,
+    "total_revision_rel": 0.046203611045852265,
+    "volume": 276.61101324555705
+   },
+   "B1-MM": {
+    "S": 0.48627209584417397,
+    "fallbacks": 0,
+    "floor": 0.39759989999999995,
+    "info_free_revision_rel": 0.15468460491457234,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.15482876639893042,
+    "total_revision_rel": 0.30951337131350276,
+    "volume": 276.61101899999994
+   },
+   "B2": {
+    "S": 0.4862720958441741,
+    "fallbacks": 0,
+    "floor": 0.39759989999999995,
+    "info_free_revision_rel": 0.18888671153178857,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.10000000464439034,
+    "total_revision_rel": 0.2888867161761789,
+    "volume": 276.611019
+   },
+   "Oracle": {
+    "floor": 0.39759989999999995,
+    "volume": 276.610991338898
+   },
+   "RH-LR": {
+    "S": 0.47503833087838127,
+    "fallbacks": 0,
+    "floor": 0.39759989999999995,
+    "info_free_revision_rel": 2.85437096211207e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.023101805986108753,
+    "total_revision_rel": 0.023101834529818375,
+    "volume": 270.2208041368584
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.4726092869380407,
+    "fallbacks": 0,
+    "floor": 0.0,
+    "info_free_revision_rel": 0.09228061903688425,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.008702685391685184,
+    "total_revision_rel": 0.10098330442856941,
+    "volume": 283.523037327
+   },
+   "B1": {
+    "S": 0.515634376614918,
+    "fallbacks": 0,
+    "floor": 0.31269990000000003,
+    "info_free_revision_rel": 1.7165758202777877e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.2377186300386388,
+    "total_revision_rel": 0.23771880169622084,
+    "volume": 309.3342188750554
+   },
+   "B1-MM": {
+    "S": 0.4880606544120754,
+    "fallbacks": 0,
+    "floor": 0.3126999,
+    "info_free_revision_rel": 0.23854143664307403,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.24934038550659277,
+    "total_revision_rel": 0.4878818221496668,
+    "volume": 292.79246718834816
+   },
+   "B2": {
+    "S": 0.4922722183081836,
+    "fallbacks": 1,
+    "floor": 0.3126998999999998,
+    "info_free_revision_rel": 0.2075366754116721,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.13879932837224404,
+    "total_revision_rel": 0.3463360037839161,
+    "volume": 295.3190264852624
+   },
+   "Oracle": {
+    "floor": 0.31269990000000003,
+    "volume": 315.3701264629841
+   },
+   "RH-LR": {
+    "S": 0.47260930202190504,
+    "fallbacks": 1,
+    "floor": 0.31269989999999986,
+    "info_free_revision_rel": 8.800213295036133e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.10098330874619743,
+    "total_revision_rel": 0.10098339674833037,
+    "volume": 283.52304637596103
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 2
+   }
+  },
+  {
+   "B0": {
+    "S": 0.5595897296054766,
+    "fallbacks": 0,
+    "floor": 0.35833325000000005,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 337.73366622663013
+   },
+   "B1": {
+    "S": 0.5595897587894052,
+    "fallbacks": 0,
+    "floor": 0.37928617638827106,
+    "info_free_revision_rel": 3.486612102367053e-07,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0851520150965892,
+    "total_revision_rel": 0.08515236375779944,
+    "volume": 337.73368384024
+   },
+   "B1-MM": {
+    "S": 0.5595897471282834,
+    "fallbacks": 0,
+    "floor": 0.37928617638827106,
+    "info_free_revision_rel": 0.129019557787331,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.10360949863648602,
+    "total_revision_rel": 0.232629056423817,
+    "volume": 337.7336768023099
+   },
+   "B2": {
+    "S": 0.5595897471282836,
+    "fallbacks": 0,
+    "floor": 0.37928617638827106,
+    "info_free_revision_rel": 0.1372753631239508,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.09999970432548705,
+    "total_revision_rel": 0.23727506744943783,
+    "volume": 337.73367680231
+   },
+   "Oracle": {
+    "floor": 0.37928617638827106,
+    "volume": 337.73366622663
+   },
+   "RH-LR": {
+    "S": 0.559589707566897,
+    "fallbacks": 0,
+    "floor": 0.37928617638827106,
+    "info_free_revision_rel": 3.032384798449937e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.005132417425738705,
+    "total_revision_rel": 0.00513244774958669,
+    "volume": 337.7336529255099
+   },
+   "shock": {
+    "kind": "demand",
+    "s": 3
+   }
+  },
+  {
+   "B0": {
+    "S": 0.6044652739353044,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 0.0,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 0.0,
+    "volume": 353.58800664119565
+   },
+   "B1": {
+    "S": 0.6044653167394458,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 7.081323490478948e-08,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 7.081323490478948e-08,
+    "volume": 353.58803167990624
+   },
+   "B1-MM": {
+    "S": 0.6044653165626661,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 0.2520943745018118,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.005255257070576589,
+    "total_revision_rel": 0.2573496315723884,
+    "volume": 353.5880315764972
+   },
+   "B2": {
+    "S": 0.6044653166852899,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 0.14588870110936158,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.005255217426783205,
+    "total_revision_rel": 0.1511439185361448,
+    "volume": 353.58803164822723
+   },
+   "Oracle": {
+    "floor": 0.4099999,
+    "volume": 353.58800664119565
+   },
+   "RH-LR": {
+    "S": 0.6044652739353044,
+    "fallbacks": 0,
+    "floor": 0.4099999,
+    "info_free_revision_rel": 5.023803992319268e-18,
+    "lp_retries": 0,
+    "revision_at_shock_rel": 0.0,
+    "total_revision_rel": 5.023803992319268e-18,
+    "volume": 353.58800664119565
+   },
+   "shock": {
+    "kind": "branch",
+    "s": 5
+   }
+  }
+ ],
+ "quick": false,
+ "seasons": 40,
+ "summary": {
+  "B0": {
+   "S": {
+    "count": 40,
+    "max": 0.7273929688996363,
+    "mean": 0.536121859448951,
+    "median": 0.5489781997042013,
+    "min": 0.3375642974621205
+   },
+   "fallback_events": 0,
+   "floor_gap_to_oracle": {
+    "count": 40,
+    "max": 0.5024999000000001,
+    "mean": 0.14025632946668304,
+    "median": 0.04145084262112586,
+    "min": 0.0
+   },
+   "info_free_revision_rel": {
+    "count": 40,
+    "max": 0.10190000063438867,
+    "mean": 0.01817230484062829,
+    "median": 0.0,
+    "min": 0.0
+   },
+   "lp_retries": 0,
+   "realized_floor": {
+    "count": 40,
+    "max": 0.49999991935483873,
+    "mean": 0.24631703216416773,
+    "median": 0.3468611326863316,
+    "min": 0.0
+   },
+   "seasons_with_info_free_revision": 15,
+   "total_revision_rel": {
+    "count": 40,
+    "max": 0.14933248731814777,
+    "mean": 0.026676326141613,
+    "median": 0.0,
+    "min": 0.0
+   }
+  },
+  "B1": {
+   "S": {
+    "count": 40,
+    "max": 0.7273930107419015,
+    "mean": 0.5421079530988157,
+    "median": 0.5565474024633986,
+    "min": 0.3375642974621206
+   },
+   "fallback_events": 0,
+   "floor_gap_to_oracle": {
+    "count": 40,
+    "max": 0.013992194481884546,
+    "mean": 0.0003498048620471178,
+    "median": 0.0,
+    "min": 0.0
+   },
+   "info_free_revision_rel": {
+    "count": 40,
+    "max": 1.5360839429743445e-06,
+    "mean": 1.1696900909954732e-07,
+    "median": 4.922468108072883e-08,
+    "min": 3.902193701531034e-17
+   },
+   "lp_retries": 0,
+   "realized_floor": {
+    "count": 40,
+    "max": 0.5299999,
+    "mean": 0.3862235567688036,
+    "median": 0.39999989999999996,
+    "min": 0.20399989999999998
+   },
+   "seasons_with_info_free_revision": 0,
+   "total_revision_rel": {
+    "count": 40,
+    "max": 0.30071512815960144,
+    "mean": 0.06521834432158528,
+    "median": 0.047199745099578715,
+    "min": 1.4851773201995608e-08
+   }
+  },
+  "B1-MM": {
+   "S": {
+    "count": 40,
+    "max": 0.7273929305104492,
+    "mean": 0.5405928389051033,
+    "median": 0.5565473980096063,
+    "min": 0.33756429683039696
+   },
+   "fallback_events": 0,
+   "floor_gap_to_oracle": {
+    "count": 40,
+    "max": 0.013992267675646985,
+    "mean": 0.0003498066918911871,
+    "median": 0.0,
+    "min": 0.0
+   },
+   "info_free_revision_rel": {
+    "count": 40,
+    "max": 0.3084906410085191,
+    "mean": 0.13283022552491133,
+    "median": 0.13899039076474407,
+    "min": 1.4312367822760323e-07
+   },
+   "lp_retries": 0,
+   "realized_floor": {
+    "count": 40,
+    "max": 0.5299999,
+    "mean": 0.38622355493895955,
+    "median": 0.39999989999999996,
+    "min": 0.20399989999999998
+   },
+   "seasons_with_info_free_revision": 36,
+   "total_revision_rel": {
+    "count": 40,
+    "max": 0.4878818221496668,
+    "mean": 0.2317596946987687,
+    "median": 0.2394114999852551,
+    "min": 1.560439539230605e-07
+   }
+  },
+  "B2": {
+   "S": {
+    "count": 40,
+    "max": 0.7273929305104492,
+    "mean": 0.540622966227217,
+    "median": 0.5535835170572416,
+    "min": 0.33756429746212063
+   },
+   "fallback_events": 4,
+   "floor_gap_to_oracle": {
+    "count": 40,
+    "max": 0.013992271193270234,
+    "mean": 0.0003498067798317739,
+    "median": 0.0,
+    "min": -5.551115123125783e-17
+   },
+   "info_free_revision_rel": {
+    "count": 40,
+    "max": 0.27304544619215987,
+    "mean": 0.13105230842138416,
+    "median": 0.14167709400835693,
+    "min": 1.4282115868976124e-07
+   },
+   "lp_retries": 0,
+   "realized_floor": {
+    "count": 40,
+    "max": 0.5299999,
+    "mean": 0.386223554851019,
+    "median": 0.39999989999999996,
+    "min": 0.20399989999999998
+   },
+   "seasons_with_info_free_revision": 37,
+   "total_revision_rel": {
+    "count": 40,
+    "max": 0.37304543168631427,
+    "mean": 0.20006195278961295,
+    "median": 0.22478929859294988,
+    "min": 1.5574143399639924e-07
+   }
+  },
+  "Oracle": {
+   "realized_floor": {
+    "count": 40,
+    "max": 0.5299999,
+    "mean": 0.38657336163085076,
+    "median": 0.39999989999999996,
+    "min": 0.20399989999999998
+   }
+  },
+  "RH-LR": {
+   "S": {
+    "count": 40,
+    "max": 0.7273929688996363,
+    "mean": 0.5361218573165478,
+    "median": 0.548978193897956,
+    "min": 0.3375642974621206
+   },
+   "fallback_events": 4,
+   "floor_gap_to_oracle": {
+    "count": 40,
+    "max": 0.013992195526620455,
+    "mean": 0.000349817388165536,
+    "median": 0.0,
+    "min": -5.551115123125783e-17
+   },
+   "info_free_revision_rel": {
+    "count": 40,
+    "max": 1.3313622979471968e-07,
+    "mean": 2.6902057330021926e-08,
+    "median": 2.6709561962234677e-09,
+    "min": 0.0
+   },
+   "lp_retries": 0,
+   "realized_floor": {
+    "count": 40,
+    "max": 0.5299998,
+    "mean": 0.38622354424268523,
+    "median": 0.3999998999999999,
+    "min": 0.20399989999999996
+   },
+   "seasons_with_info_free_revision": 0,
+   "total_revision_rel": {
+    "count": 40,
+    "max": 0.14933263073558503,
+    "mean": 0.030787309465373947,
+    "median": 0.011951776530727723,
+    "min": 0.0
+   }
+  }
+ },
+ "threshold_relative": 1e-05
+}

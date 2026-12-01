@@ -1,0 +1,46 @@
+{
+ "acceptance": {
+  "budget_ok": true,
+  "dual_ok": true,
+  "lmax_ok": true,
+  "lp_ok": true,
+  "rel_tol": 1e-07
+ },
+ "budget_lp_vs_inverse_abs": {
+  "count": 3600,
+  "max": 1.87662385631171e-13,
+  "mean": 4.081151770121073e-16,
+  "median": 0.0,
+  "min": 0.0
+ },
+ "dual_vs_exact_rel": {
+  "count": 5816,
+  "max": 8.540177112501203e-16,
+  "mean": 5.806251531088354e-17,
+  "median": 0.0,
+  "min": 0.0
+ },
+ "experiment": "e01_exactness",
+ "lmax_lp_vs_exact_abs": {
+  "count": 1200,
+  "max": 1.1102230246251565e-16,
+  "mean": 9.934183105760515e-18,
+  "median": 0.0,
+  "min": 0.0
+ },
+ "lp_max_violation": {
+  "count": 5816,
+  "max": 2.842170943040401e-14,
+  "mean": 7.346887980303231e-16,
+  "median": 0.0,
+  "min": 0.0
+ },
+ "lp_vs_exact_rel": {
+  "count": 5816,
+  "max": 8.540177112501203e-16,
+  "mean": 7.348299444619656e-17,
+  "median": 0.0,
+  "min": 0.0
+ },
+ "quick": false
+}

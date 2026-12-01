@@ -1,0 +1,15 @@
+{
+ "acceptance": {
+  "lp_ok": true,
+  "rel_tol": 1e-07
+ },
+ "experiment": "e04_polymatroid",
+ "formula_vs_direct_lp_rel": {
+  "count": 360,
+  "max": 1.0547118733938987e-15,
+  "mean": 7.17255074355334e-17,
+  "median": 0.0,
+  "min": 0.0
+ },
+ "quick": false
+}

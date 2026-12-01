@@ -1,0 +1,215 @@
+{
+ "examples": {
+  "chain": {
+   "M0": "188",
+   "M0_match_review": true,
+   "breakpoints_match_review": true,
+   "interior_breakpoints": 19,
+   "knots": [
+    [
+     "0",
+     "188"
+    ],
+    [
+     "36/1157",
+     "188"
+    ],
+    [
+     "87/1157",
+     "239"
+    ],
+    [
+     "22/291",
+     "69823/291"
+    ],
+    [
+     "138/1781",
+     "437049/1781"
+    ],
+    [
+     "94/1199",
+     "299355/1199"
+    ],
+    [
+     "8/97",
+     "26541/97"
+    ],
+    [
+     "13/154",
+     "22034/77"
+    ],
+    [
+     "121/1420",
+     "20795/71"
+    ],
+    [
+     "5/56",
+     "2332/7"
+    ],
+    [
+     "27/221",
+     "147059/221"
+    ],
+    [
+     "1/8",
+     "5557/8"
+    ],
+    [
+     "170/1199",
+     "1058678/1199"
+    ],
+    [
+     "293/1975",
+     "381002/395"
+    ],
+    [
+     "33/221",
+     "216244/221"
+    ],
+    [
+     "95/582",
+     "234631/194"
+    ],
+    [
+     "1/6",
+     "2549/2"
+    ],
+    [
+     "194/1157",
+     "1496979/1157"
+    ],
+    [
+     "94/551",
+     "747545/551"
+    ],
+    [
+     "235/1281",
+     "709386/427"
+    ],
+    [
+     "190/1021",
+     "1801603/1021"
+    ]
+   ],
+   "lmax": "190/1021",
+   "lmax_match_review": true,
+   "m": 5,
+   "n": 8,
+   "n_plus_m": 13,
+   "slopes": [
+    "0",
+    "1157",
+    "2314",
+    "2896",
+    "4677",
+    "5876",
+    "6458",
+    "8460",
+    "9880",
+    "10104",
+    "10325",
+    "11221",
+    "12420",
+    "14395",
+    "16605",
+    "18933",
+    "19185",
+    "21499",
+    "23703",
+    "39075"
+   ]
+  },
+  "example_9_1": {
+   "inverse": {
+    "12": "2/5",
+    "4": "1/5",
+    "6": "1/4",
+    "8": "3/10"
+   },
+   "inverse_match_paper": true,
+   "knots": [
+    [
+     "0",
+     "4"
+    ],
+    [
+     "1/5",
+     "4"
+    ],
+    [
+     "2/5",
+     "12"
+    ]
+   ],
+   "knots_match_paper": true,
+   "lmax": "2/5"
+  },
+  "example_9_2": {
+   "knots": [
+    [
+     "0",
+     "3/10"
+    ],
+    [
+     "1/5",
+     "3/10"
+    ],
+    [
+     "9/20",
+     "31/20"
+    ],
+    [
+     "1/2",
+     "19/10"
+    ]
+   ],
+   "knots_match_paper": true,
+   "lmax": "1/2"
+  }
+ },
+ "experiment": "e01_exactness",
+ "quick": false,
+ "random": {
+  "checks": {
+   "antichain_13_eq_14": 5452,
+   "antichain_13_eq_Y_minus_F": 9795,
+   "convex_nondecreasing": 1200,
+   "greedy_below_y": 9795,
+   "greedy_cost_eq_M": 9795,
+   "greedy_feasible": 9795,
+   "inverse_roundtrip": 5990,
+   "pwl_vs_point": 9795,
+   "unit_formula_eq_weighted": 2083,
+   "unit_frontier_eq_weighted": 400,
+   "unit_recovery": 2083
+  },
+  "failed_instances": [],
+  "failures": {
+   "antichain_13_eq_14": 0,
+   "antichain_13_eq_Y_minus_F": 0,
+   "convex_nondecreasing": 0,
+   "greedy_below_y": 0,
+   "greedy_cost_eq_M": 0,
+   "greedy_feasible": 0,
+   "inverse_roundtrip": 0,
+   "pwl_vs_point": 0,
+   "unit_formula_eq_weighted": 0,
+   "unit_frontier_eq_weighted": 0,
+   "unit_recovery": 0
+  },
+  "instances": 1200,
+  "interior_breakpoints": {
+   "count": 1200,
+   "max": "23",
+   "mean": "101/48",
+   "mean_float": 2.1041666666666665,
+   "median": "0",
+   "min": "0"
+  },
+  "n_range": [
+   1,
+   30
+  ],
+  "singleton_domains": 490
+ }
+}

@@ -1,0 +1,22 @@
+# allowlist: ignore everything, then re-include the published files
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/LICENSE-DATA.md
+!/CITATION.cff
+!/main.py
+!/requirements.txt
+!/requirements-lock.txt
+!/src/
+!/experiments/
+!/tests/
+!/DATA/
+!/results/
+
+# never publish caches or the smoke-test output
+__pycache__/
+*.pyc
+.pytest_cache/
+/results_quick/

@@ -1,0 +1,9 @@
+{
+ "experiment": "e05_solution_path",
+ "failures": 0,
+ "instances_with_positive_domain": 710,
+ "interpolated_points": 12940,
+ "quick": false,
+ "segments": 3235,
+ "statement": "x(theta) = (1-theta) x_a + theta x_b with greedy optima at consecutive knots is feasible and D(x(theta)) = M(l(theta)) exactly"
+}

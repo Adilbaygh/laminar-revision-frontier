@@ -1,0 +1,4 @@
+# Data and result files are checksummed (results/SHA256SUMS, results/SHA256SUMS_e09):
+# store and check them out byte-exact on every platform.
+DATA/** -text
+results/** -text

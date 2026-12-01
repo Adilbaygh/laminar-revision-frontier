@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the article given in README.md and this repository."
+title: "laminar-revision-frontier: exact weighted revision frontiers under laminar capacity constraints"
+abstract: "Reproducibility package for the article 'Weighted revision frontiers under laminar capacity constraints: exact computation, breakpoint complexity and rolling-horizon plan repair': exact rational computation of the weighted L1 revision frontier, breakpoint constructions, lossy irrigation trees and a rolling-horizon irrigation study."
+type: software
+authors:
+  - family-names: Kudaybergenov
+    given-names: Adilbay
+    orcid: "https://orcid.org/0000-0002-2630-5182"
+    affiliation: "Karakalpak State University, Nukus, Uzbekistan"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/Adilbaygh/laminar-revision-frontier"
+keywords:
+  - laminar constraints
+  - parametric linear programming
+  - polymatroid greedy algorithm
+  - breakpoint complexity
+  - plan revision
+  - irrigation networks

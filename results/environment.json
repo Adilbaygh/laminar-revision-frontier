@@ -1,0 +1,15 @@
+{
+ "cpu_count": 12,
+ "cpu_name": "AMD Ryzen 5 5500U with Radeon Graphics",
+ "implementation": "CPython",
+ "lp_solver": "scipy.optimize.linprog(method='highs'), default options, presolve on, thread count not set",
+ "machine": "AMD64",
+ "matplotlib": "3.11.2",
+ "numpy": "2.5.5",
+ "platform": "Windows-10-10.0.19045-SP0",
+ "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+ "pytest": "9.2.0",
+ "python": "3.13.5",
+ "ram_gb": 7.3,
+ "scipy": "1.18.1"
+}
