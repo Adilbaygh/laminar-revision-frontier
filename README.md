@@ -5,6 +5,8 @@ Reproducibility package for the article
 > A. Kudaybergenov. *Weighted revision frontiers under laminar capacity constraints: exact
 > computation, breakpoint complexity and rolling-horizon plan repair.* Manuscript, 2026.
 
+The archived version of this package is available on Zenodo: <https://doi.org/10.5281/zenodo.24732315>.
+
 The package computes the least weighted L1 revision `M_w(l)` of a reference plan that guarantees
 every user at least the share `l` of its demand under individual bounds and capacities on a
 laminar family of user groups. The frontier is computed as one exact piecewise-linear function on
@@ -180,6 +182,7 @@ results/                exact and float results, timings, figures, checksums
 
 ## Citation and licence
 
-Please cite the article; `CITATION.cff` gives the metadata of this repository. The code is
+Please cite the article and the archived version of this package (<https://doi.org/10.5281/zenodo.24732315>);
+`CITATION.cff` gives its metadata. The code is
 licensed under the MIT License (`LICENSE`); the generated instances in `DATA/` and the results
 and figures in `results/` under CC BY 4.0 (`LICENSE-DATA.md`).
