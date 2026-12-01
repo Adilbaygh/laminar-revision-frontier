@@ -297,37 +297,39 @@ def _e09_cells(e09):
 
 
 def fig_e09_revisions(cfg, e09):
+    """Figure 5 of the article: rows are the network variants, columns the numbers of users. The figure is
+    drawn at its printed width (about 6.3 in), so the font sizes below are the printed sizes."""
     keys = _e09_cells(e09)
     rows = e09["per_season"]
-    ncol = 2
-    nrow = (len(keys) + 1) // 2
-    fig, axes = plt.subplots(nrow, ncol, figsize=(7.2, 2.3 * nrow), squeeze=False, sharey=False)
-    for idx, key in enumerate(keys):
-        ax = axes[idx // ncol][idx % ncol]
-        n = int(key.split("|")[0].split("=")[1])
-        v = key.split("|")[1]
-        rs = [r for r in rows if r["n"] == n and r["variant"] == v]
-        data = [[r[p]["total_revision_rel"] for r in rs] for p in E09_POLICIES]
-        bp = ax.boxplot(data, patch_artist=True, widths=0.55, medianprops={"color": INK, "linewidth": 1.1},
-                        flierprops={"marker": "o", "markersize": 2.5, "markeredgecolor": INK2})
-        for k, patch in enumerate(bp["boxes"]):
-            patch.set_facecolor((SLOTS + ["#6a4ce2"])[k % 7])
-            patch.set_alpha(0.55)
-            patch.set_edgecolor(INK2)
-        ax.set_xticks(range(1, len(E09_POLICIES) + 1))
-        ax.set_xticklabels(E09_POLICIES, fontsize=6.5, rotation=30)
-        ax.set_title(f"n = {n}, {'one terminal per user' if v == 'single' else '2-3 terminals per user'}",
-                     loc="left", fontsize=8)
-        if idx % ncol == 0:
-            ax.set_ylabel("total revision\n(share of plan)")
-    for idx in range(len(keys), nrow * ncol):
-        axes[idx // ncol][idx % ncol].axis("off")
+    sizes = sorted({int(k.split("|")[0].split("=")[1]) for k in keys})
+    variants = [v for v in ("single", "multi") if any(k.endswith("|" + v) for k in keys)]
+    fig, axes = plt.subplots(len(variants), len(sizes), figsize=(6.3, 1.9 * len(variants)), squeeze=False)
+    for i, v in enumerate(variants):
+        for j, n in enumerate(sizes):
+            ax = axes[i][j]
+            rs = [r for r in rows if r["n"] == n and r["variant"] == v]
+            if not rs:
+                ax.axis("off")
+                continue
+            data = [[r[p]["total_revision_rel"] for r in rs] for p in E09_POLICIES]
+            bp = ax.boxplot(data, patch_artist=True, widths=0.55, medianprops={"color": INK, "linewidth": 1.1},
+                            flierprops={"marker": "o", "markersize": 2.5, "markeredgecolor": INK2})
+            for k, patch in enumerate(bp["boxes"]):
+                patch.set_facecolor((SLOTS + ["#6a4ce2"])[k % 7])
+                patch.set_alpha(0.55)
+                patch.set_edgecolor(INK2)
+            ax.set_xticks(range(1, len(E09_POLICIES) + 1))
+            ax.set_xticklabels(E09_POLICIES, fontsize=8, rotation=45, ha="right", rotation_mode="anchor")
+            ax.set_title(f"{n} users, variant {'A' if v == 'single' else 'B'}", loc="left", fontsize=9)
+            if j == 0:
+                ax.set_ylabel("total revision\n(share of plan)")
     fig.tight_layout()
     _save(fig, cfg, "fig10_e09_revisions",
           "Rolling-horizon irrigation study (Figure 5 of the article, Section 7.5; 16 ten-day periods, 1-3 shocks per season, budget 10% of the "
           "initial plan volume per update): total plan revision per season as a share of the initial plan, "
-          "by policy, for each size n and network variant. RH-LR-D is the exploratory variant whose budget "
-          "is added to the mandatory repair.")
+          "by policy. Columns: 20, 80 and 200 users; rows: variant A (one terminal per user) and variant B "
+          "(two or three terminals per user). RH-LR-D is the exploratory variant whose budget is added to the "
+          "mandatory repair.")
 
 
 def fig_e09_paired(cfg, e09):

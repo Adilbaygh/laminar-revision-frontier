@@ -18,6 +18,6 @@
 
 **fig09_scaling.** Wall time (median of up to five repeats; Section 7.3) of the complete exact frontier against n for four tree shapes and r distinct weights. Times are machine dependent (see results/environment.json).
 
-**fig10_e09_revisions.** Rolling-horizon irrigation study (Figure 5 of the article, Section 7.5; 16 ten-day periods, 1-3 shocks per season, budget 10% of the initial plan volume per update): total plan revision per season as a share of the initial plan, by policy, for each size n and network variant. RH-LR-D is the exploratory variant whose budget is added to the mandatory repair.
+**fig10_e09_revisions.** Rolling-horizon irrigation study (Figure 5 of the article, Section 7.5; 16 ten-day periods, 1-3 shocks per season, budget 10% of the initial plan volume per update): total plan revision per season as a share of the initial plan, by policy. Columns: 20, 80 and 200 users; rows: variant A (one terminal per user) and variant B (two or three terminals per user). RH-LR-D is the exploratory variant whose budget is added to the mandatory repair.
 
 **fig11_e09_paired.** Paired differences between policies over the same seasons: median (marker) and bootstrap 95% interval of the median (line; 2000 resamples of seasons), for total revision, realized floor and seasonal satisfaction S, per size and network variant.

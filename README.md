@@ -33,7 +33,7 @@ article.
 | Source-equivalent form of a fixed-route lossy tree, (5.1)-(5.2), Theorem 5.1 | `lrf.transform` | `test_transform.py` | e03 -> `e03_loss_transform.*.json` |
 | Repair selected by the net metric (Theorem 5.2) and the tail shares of Section 7.4 | `experiments/e03_loss_transform.py` | `test_transform.py` | e03 |
 | Rolling horizon without new information (Proposition 6.1, Section 7.5) | `lrf.rolling` | `test_rolling.py` | e06 -> `e06_time_consistency.float.json` |
-| Rolling-horizon irrigation study (Section 7.5, Table 3, Figure 5): 16 ten-day periods, n = 20, 80, 200, one or 2-3 terminals per user, 1-3 shocks per season; leakage test; exact frontier against LP in the laminar variant | `lrf.irrigation`, `lrf.rh_network` | `test_irrigation.py` | e09 -> `e09_network_rh.float.json` |
+| Rolling-horizon irrigation study (Section 7.5, Table 3, Figure 5): 16 ten-day periods, 20, 80 or 200 users, one or 2-3 terminals per user, 1-3 shocks per season; leakage test; exact frontier against LP in the laminar variant | `lrf.irrigation`, `lrf.rh_network` | `test_irrigation.py` | e09 -> `e09_network_rh.float.json` |
 | Supplementary, not in the article: formula (3.3) with the residual rank of a network polymatroid | `lrf.polymatroid` | `test_polymatroid.py` | e04 -> `e04_polymatroid.*.json` |
 | Supplementary, not in the article: one persistent shock per season, small seasons | `lrf.rolling.run_policy` | `test_rolling.py` | e07 -> `e07_rolling_shocks.float.json` |
 
