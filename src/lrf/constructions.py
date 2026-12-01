@@ -10,7 +10,10 @@
   weights (r = q) under a non-binding perfect binary tree; copy c has its demands scaled
   by s_c in [1, 1 + SCALE_SPAN) so that the knot sets of the copies are pairwise disjoint
   and all protected knots stay inside the common domain (Lemma 4.1, see
-  r_copies_family).
+  r_copies_family);
+* general_r_family: the same copies with the weights of the last copy increased by k, which
+  gives r = q + k distinct weights for an r that is not a power of two (extension of
+  Proposition 4.1, experiment e10).
 """
 from __future__ import annotations
 
@@ -304,3 +307,52 @@ def r_copies_family(base_raw, ncopies, span=SCALE_SPAN):
                            meta={"q": q, "copies": ncopies, "span": str(span),
                                  "scales": [str(v) for v in scales], "base_lmax": str(bfront.lmax),
                                  "domain_endpoint": str(endpoint)})
+
+
+# ---------------------------------------------------------------------- arbitrary r (e10)
+def general_r_family(base_raw, ncopies, extra, span=SCALE_SPAN):
+    """r_copies_family with r = q + extra distinct weights (0 <= extra < q; extra > 0 needs >= 2 copies).
+
+    The weights of the last copy are increased by `extra`, so the weight values are 1, ..., q + extra.
+    Weight-shift identity: for every instance and every constant c >= 0, M_{w+c} = M_w + c M_1, because
+    the greedy optimum of Theorem 3.2 attains all prefix ranks of the weight classes, including the rank
+    of N, and therefore also maximizes delta(N). In a balanced copy p = U = 1, so y = 1 on the domain and
+    M_1 is constant there (Theorem 3.1). The shift thus adds a constant to the frontier of the copy and
+    keeps its knots: the instance has r distinct weights and the knots of
+    r_copies_family(base_raw, ncopies), at least (n/2) floor(log2 r) of them in (0, 1/2].
+    """
+    inst = r_copies_family(base_raw, ncopies, span)
+    q = len(base_raw["d"])
+    if not 0 <= extra < q:
+        raise ValueError("extra must satisfy 0 <= extra < q")
+    if extra and ncopies < 2:
+        raise ValueError("a weight shift needs at least two copies")
+    w = list(inst.w)
+    first = (ncopies - 1) * q
+    for i in range(first, first + q):
+        w[i] += extra
+    meta = dict(inst.meta, shift=extra, shifted_copy=ncopies - 1, r=q + extra)
+    return LaminarInstance(inst.d, inst.U, inst.p, w, inst.nodes,
+                           name=f"generalr_q{q}_c{ncopies}_k{extra}", meta=meta)
+
+
+def copy_instance(base_raw, scale, extra=0):
+    """One copy of the balanced instance as a stand-alone instance: demands times `scale`,
+    weights increased by `extra` (independent check of the separation in general_r_family)."""
+    base = balanced_instance(base_raw)
+    return LaminarInstance([v * scale for v in base.d], base.U, base.p, [v + extra for v in base.w],
+                           base.nodes, name=f"copy_q{base.n}", meta={"scale": str(scale), "shift": extra})
+
+
+def perfect_binary_sum_rv_bound(n, r):
+    """Upper bound on sum_v r_v for a perfect binary tree with n = 2^h leaves and r distinct weights:
+    sum_{j=1..h} (n / 2^j) min(r, 2^j), since the n / 2^j resources of height j have 2^j leaves each.
+    For 1 <= r <= n this equals n t + n r / 2^t - r with t = floor(log2 r)."""
+    if n < 1 or n & (n - 1):
+        raise ValueError("n must be a power of two")
+    total, size = 0, 2
+    while size <= n:
+        total += (n // size) * min(r, size)
+        size *= 2
+    return total
+

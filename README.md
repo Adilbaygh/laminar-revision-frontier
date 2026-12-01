@@ -28,6 +28,7 @@ article.
 | Breakpoint bounds n + r m and n + sum_v r_v (Theorem 4.1), m + n(5 log2 n + 4) (Theorem 4.2) | `lrf.frontier.breakpoint_bounds` | `test_bounds.py` | e02 -> `e02_breakpoints.exact.json` |
 | Chain of Example 4.1 (19 > n + m = 13 breakpoints, Figure 2); doubling family of Theorem 4.3 ((n/2) log2 n breakpoints in (0, 1/2], Table 2, Figure 3); star family with 2n - 2 breakpoints | `lrf.constructions` | `test_bounds.py`, `test_examples.py` | e02 |
 | Scaled copies of Lemma 4.1 and Proposition 4.1 ((n/2) log2 r breakpoints in (0, 1/2] for n up to 4096 and up to 256 copies; the conditions of the lemma are checked exactly; Figure 4) | `lrf.constructions.r_copies_family` | `test_bounds.py` | e02 |
+| Proposition 4.1 for every r: weight-shift identity of Lemma 4.2 (exact, on the 1200 instances of Table 1), shifted copies for r that is not a power of two ((n/2) floor(log2 r) breakpoints in (0, 1/2], 33 combinations, n up to 1024), the case r = 1, and the upper bound on random perfect binary trees | `lrf.constructions.general_r_family`, `lrf.constructions.perfect_binary_sum_rv_bound` | `test_general_r.py` | e10 -> `e10_general_r.exact.json` |
 | Random instances with binding capacities, frontier size and time against n, r and shape (Section 7.3) | `lrf.generators`, `lrf.frontier` | `test_bounds.py` | e02, e08 -> `e08_scaling.exact.json`, `timings/e08_scaling.json` |
 | Source-equivalent form of a fixed-route lossy tree, (5.1)-(5.2), Theorem 5.1 | `lrf.transform` | `test_transform.py` | e03 -> `e03_loss_transform.*.json` |
 | Repair selected by the net metric (Theorem 5.2) and the tail shares of Section 7.4 | `experiments/e03_loss_transform.py` | `test_transform.py` | e03 |
@@ -56,6 +57,9 @@ these labels.
 | H17a | e09 | The paired median floor difference RH-LR - B1 is at most 0.01 in absolute value | confirmed in 6 of 6 cells |
 | H17b | e09 | The paired median of the seasonal satisfaction difference S(RH-LR) - S(B1) is at most 0 | refuted in 4 of 6 cells |
 | H18 | e09 | In the laminar variant, the exact B_min and B agree with the LP values to a relative 1e-7, and Lambda to an absolute 1e-7 | confirmed in 3 of 3 cells |
+| H19 | e10 | The weight-shift identity M_{w+c} = M_w + c M_1 holds exactly at all knots of the 1200 random instances, and the breakpoints of M_{w+c} are the union of those of M_w and M_1 | confirmed |
+| H20 | e10 | In 33 combinations with r not a power of two, the shifted copies have exactly r distinct weights, the knots of the unshifted family, a common domain endpoint above 1/2 and at least (n/2) floor(log2 r) breakpoints in (0, 1/2]; for r = 1 the equal-weight instance has n breakpoints | confirmed |
+| H21 | e10 | K <= n + sum_v r_v <= n(t + 1) + n r / 2^t - r with t = floor(log2 r) on the shifted copies and on 190 random perfect binary trees | confirmed |
 
 ## Identifiers with historical names
 
@@ -100,7 +104,8 @@ python main.py all                  # full run, writes results/ (see the timings
 python main.py verify               # re-check results/SHA256SUMS and results/SHA256SUMS_e09
 ```
 
-Single steps: `python main.py data | e01 | ... | e08 | figures | env | checksums`.
+Single steps: `python main.py data | e01 | ... | e08 | e10 | figures | env | checksums`. `all` includes e10
+(a few minutes).
 
 e09 is long (about 100 minutes with 6 worker processes on the reference laptop; see
 `results/timings/e09.json`) and runs separately:

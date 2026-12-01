@@ -1,6 +1,6 @@
-"""Entry point: python main.py {all,data,e01,...,e09,figures,env,checksums,verify} [--quick] [--workers N]
+"""Entry point: python main.py {all,data,e01,...,e10,figures,env,checksums,verify} [--quick] [--workers N]
 
-  all        data + e01..e08 + figures + env + checksums (e09 is long and runs separately)
+  all        data + e01..e08, e10 + figures + env + checksums (e09 is long and runs separately)
   data       build the DATA/ instance files (deterministic; existing files are reused)
   eNN        one experiment; e09 runs its seasons in N worker processes
   figures    figures from the result files
@@ -22,13 +22,13 @@ sys.path.insert(0, str(ROOT))
 from experiments import common                                    # noqa: E402
 from experiments import (e01_exactness, e02_breakpoints, e03_loss_transform, e04_polymatroid,  # noqa: E402
                          e05_solution_path, e06_time_consistency, e07_rolling_shocks, e08_scaling,
-                         e09_network_rh)
+                         e09_network_rh, e10_general_r)
 from lrf.store import dump_json, environment_record, verify_checksums, write_checksums  # noqa: E402
 
 EXPERIMENTS = {
     "e01": e01_exactness.run, "e02": e02_breakpoints.run, "e03": e03_loss_transform.run,
     "e04": e04_polymatroid.run, "e05": e05_solution_path.run, "e06": e06_time_consistency.run,
-    "e07": e07_rolling_shocks.run, "e08": e08_scaling.run,
+    "e07": e07_rolling_shocks.run, "e08": e08_scaling.run, "e10": e10_general_r.run,
 }
 
 
