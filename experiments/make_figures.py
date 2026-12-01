@@ -62,7 +62,7 @@ def fig_examples(cfg, e01):
             elif v == vs[0] and k == 0:
                 off, ha, va = (3, 7), "left", "bottom"           # domain start: label above-right
             elif v == vs[0]:
-                off, ha, va = (-3, 7), "right", "bottom"         # end of the initial plateau: above-left
+                off, ha, va = (3, -7), "left", "top"             # end of the initial plateau: below-right
             else:
                 off, ha, va = (7, -5), "left", "top"             # rising part: label below-right
             ax.annotate(f"({xq}, {vq})", (x, v), textcoords="offset points", xytext=off, ha=ha, va=va,
